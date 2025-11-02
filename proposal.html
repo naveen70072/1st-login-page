@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Question ❤️</title>
+    <link rel="stylesheet" href="proposal-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="hearts-background">
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+        <div class="heart"></div>
+    </div>
+
+    <div class="container" id="mainContainer">
+        <div class="content-wrapper">
+            <h1 class="main-title">There's Something I Need to Ask You...</h1>
+            <p class="intro-text">Click the envelope to reveal my question</p>
+            
+            <div class="envelope-wrapper" id="envelopeWrapper">
+                <div class="envelope" id="envelope">
+                    <div class="flap"></div>
+                    <div class="body"></div>
+                    <div class="letter" id="letter">
+                        <div class="letter-content">
+                            <h2>My Dearest,</h2>
+                            <p>Every moment with you feels like magic. Your smile brightens my darkest days, and your laughter is my favorite melody.</p>
+                            <p>I can't imagine my life without you in it, and I don't want to spend another day without asking you this...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="continue-btn hidden" id="continueBtn">Continue ❤️</button>
+        </div>
+    </div>
+
+    <div class="question-container hidden" id="questionContainer">
+        <div class="question-content">
+            <h1 class="question-title">Will You Be Mine?</h1>
+            <p class="question-subtitle">Will you make me the happiest person alive?</p>
+            
+            <div class="buttons-container">
+                <button class="answer-btn yes-btn" id="yesBtn">Yes! 💕</button>
+                <button class="answer-btn no-btn" id="noBtn">No</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="response-container hidden" id="responseContainer">
+        <div class="response-content">
+            <h1 class="response-title" id="responseTitle"></h1>
+            <p class="response-text" id="responseText"></p>
+            <div class="celebration" id="celebration"></div>
+        </div>
+    </div>
+
+    <script src="proposal-script.js"></script>
+</body>
+</html>
